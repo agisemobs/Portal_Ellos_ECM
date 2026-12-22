@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#662D7D">
-  <title>Cadastro de usuário da contratada | Portal Ellos ECM</title>
+  <title>Cadastro de usuário da Contratada | Portal Ellos ECM</title>
   <meta name="description" content="Cadastro de usuário da contratada no Sistema Ellos ECM.">
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -24,49 +24,61 @@
   <header class="topo">
     <div class="faixa" aria-hidden="true"></div>
     <div class="conteudo topo__linha">
-      <a class="topo__logo" href="../index.html"><img src="../assets/img/logo-contagem.png" width="232" height="260" alt="Prefeitura de Contagem, Trabalho todo dia. Ir para o início do Portal Ellos"></a>
+      <a class="topo__logo" href="../index.html"><img src="../assets/img/logo-contagem.png" width="232" height="260"
+          alt="Prefeitura de Contagem, Trabalho todo dia. Ir para o início do Portal Ellos"></a>
       <div class="topo__titulo">
         <p class="topo__marca">Assessoria de Gestão e Inovação – Semobs</p>
         <p class="topo__nome">Portal Ellos ECM</p>
-        <p class="topo__sub">Cadastro e tutoriais do sistema de gestão de obras</p>
+        <p class="topo__sub">Cadastro e Tutoriais do Sistema de Gestão de Obras</p>
       </div>
-      <a class="topo__voltar" href="https://portal.contagem.mg.gov.br/" rel="noopener">‹ Portal da Prefeitura</a>
-    </div>
+      <div class="topo__acoes">
+
+        <a class="topo__voltar" href="https://portal.contagem.mg.gov.br/" rel="noopener">
+          Portal da Prefeitura
+        </a>
+
+        <a class="topo__ellos" href="https://ellosecm.com.br/semobs/"> Sistema Ellos
+          Ecm</a>
+      </div>
   </header>
 
   <nav class="menu" aria-label="Principal">
     <div class="conteudo">
       <a href="../index.html">Início</a>
-      <a href="../paginas/cadastro-contratada.html" aria-current="page">Cadastro contratada</a>
-      <a href="../paginas/cadastro-contratante.html">Cadastro contratante</a>
-      <a href="../paginas/tutoriais-contratada.html">Tutoriais contratada</a>
-      <a href="../paginas/tutoriais-contratante.html">Tutoriais contratante</a>
+      <a href="../paginas/cadastro-contratada.html" aria-current="page">Cadastro de Contratada</a>
+      <a href="../paginas/cadastro-contratante.html">Cadastro de Contratante</a>
+      <a href="../paginas/tutoriais-contratada.html">Tutoriais de Contratada</a>
+      <a href="../paginas/tutoriais-contratante.html">Tutoriais de Contratante</a>
     </div>
   </nav>
 
   <main id="principal" class="conteudo">
     <div class="titulo-pagina">
-      <h1>Cadastro de usuário da contratada</h1>
-      <p>Empresas e profissionais que executam obras e serviços. Campos com <span class="obrigatorio"></span> são obrigatórios.</p>
+      <h1>Cadastro de Usuário da Contratada</h1>
+      <p>Empresas e profissionais que executam obras e serviços.</p>
+      <p>Campos com <span class="obrigatorio"></span> são obrigatórios.</p>
     </div>
 
     <form id="cadastroForm" data-perfil="contratada" novalidate>
       <section class="secao">
-        <h2 class="secao__titulo">Dados pessoais</h2>
+        <h2 class="secao__titulo">Dados Pessoais</h2>
         <div class="campos">
           <div class="campo">
             <label for="nomeCompleto" class="obrigatorio">Nome completo</label>
-            <input type="text" id="nomeCompleto" name="nomeCompleto" required autocomplete="name" aria-describedby="nomeCompleto-error">
+            <input type="text" id="nomeCompleto" name="nomeCompleto" required autocomplete="name"
+              aria-describedby="nomeCompleto-error">
             <span class="erro" id="nomeCompleto-error"></span>
           </div>
           <div class="campo">
             <label for="email" class="obrigatorio">E-mail</label>
-            <input type="email" id="email" name="email" required placeholder="seuemail@email.com" autocomplete="email" aria-describedby="email-error">
+            <input type="email" id="email" name="email" required placeholder="seuemail@email.com" autocomplete="email"
+              aria-describedby="email-error">
             <span class="erro" id="email-error"></span>
           </div>
           <div class="campo">
             <label for="cpf" class="obrigatorio">CPF</label>
-            <input type="text" id="cpf" name="cpf" required placeholder="000.000.000-00" inputmode="numeric" aria-describedby="cpf-error">
+            <input type="text" id="cpf" name="cpf" required placeholder="000.000.000-00" inputmode="numeric"
+              aria-describedby="cpf-error">
             <span class="erro" id="cpf-error"></span>
           </div>
           <div class="campo">
@@ -75,17 +87,20 @@
           </div>
           <div class="campo">
             <label for="dataNascimento" class="obrigatorio">Data de nascimento</label>
-            <input type="date" id="dataNascimento" name="dataNascimento" required autocomplete="bday" aria-describedby="dataNascimento-error">
+            <input type="date" id="dataNascimento" name="dataNascimento" required autocomplete="bday"
+              aria-describedby="dataNascimento-error">
             <span class="erro" id="dataNascimento-error"></span>
           </div>
           <div class="campo">
             <label for="telefone" class="obrigatorio">Telefone</label>
-            <input type="tel" id="telefone" name="telefone" required placeholder="(99) 91234-5678" autocomplete="tel-national" aria-describedby="telefone-error">
+            <input type="tel" id="telefone" name="telefone" required placeholder="(99) 91234-5678"
+              autocomplete="tel-national" aria-describedby="telefone-error">
             <span class="erro" id="telefone-error"></span>
           </div>
           <div class="campo">
             <label for="cep" class="obrigatorio">CEP</label>
-            <input type="text" id="cep" name="cep" required placeholder="00000-000" inputmode="numeric" autocomplete="postal-code" aria-describedby="cep-error">
+            <input type="text" id="cep" name="cep" required placeholder="00000-000" inputmode="numeric"
+              autocomplete="postal-code" aria-describedby="cep-error">
             <span class="erro" id="cep-error"></span>
           </div>
           <div class="campo">
@@ -98,13 +113,14 @@
           </div>
           <div class="campo campo--inteiro">
             <label for="endereco_complemento">Complemento do endereço</label>
-            <input type="text" id="endereco_complemento" name="endereco_complemento" placeholder="Apto, Bloco, Sala, etc.">
+            <input type="text" id="endereco_complemento" name="endereco_complemento"
+              placeholder="Apto, Bloco, Sala, etc.">
           </div>
         </div>
       </section>
 
       <section class="secao">
-        <h2 class="secao__titulo">Dados da empresa</h2>
+        <h2 class="secao__titulo">Dados da Empresa</h2>
         <div class="campos">
           <div class="campo">
             <label for="razaoSocial" class="obrigatorio">Razão social</label>
@@ -113,12 +129,14 @@
           </div>
           <div class="campo">
             <label for="telefoneEmpresa">Telefone da empresa</label>
-            <input type="tel" id="telefoneEmpresa" name="telefoneEmpresa" placeholder="(99) 91234-5678" aria-describedby="telefoneEmpresa-error">
+            <input type="tel" id="telefoneEmpresa" name="telefoneEmpresa" placeholder="(99) 91234-5678"
+              aria-describedby="telefoneEmpresa-error">
             <span class="erro" id="telefoneEmpresa-error"></span>
           </div>
           <div class="campo">
             <label for="cepEmpresa">CEP da empresa</label>
-            <input type="text" id="cepEmpresa" name="cepEmpresa" placeholder="00000-000" inputmode="numeric" aria-describedby="cepEmpresa-error">
+            <input type="text" id="cepEmpresa" name="cepEmpresa" placeholder="00000-000" inputmode="numeric"
+              aria-describedby="cepEmpresa-error">
             <span class="erro" id="cepEmpresa-error"></span>
           </div>
           <div class="campo">
@@ -127,7 +145,8 @@
           </div>
           <div class="campo campo--inteiro">
             <label for="enderecoEmpresaCompleto">Endereço da empresa</label>
-            <input type="text" id="enderecoEmpresaCompleto" name="enderecoEmpresaCompleto" placeholder="Preenchido automaticamente pelo CEP" readonly>
+            <input type="text" id="enderecoEmpresaCompleto" name="enderecoEmpresaCompleto"
+              placeholder="Preenchido automaticamente pelo CEP" readonly>
           </div>
           <div class="campo campo--inteiro">
             <label for="complementoEmpresa">Complemento do endereço</label>
@@ -135,19 +154,21 @@
           </div>
           <div class="campo">
             <label for="cargo" class="obrigatorio">Cargo</label>
-            <input type="text" id="cargo" name="cargo" required placeholder="Ex.: Engenheiro Civil" aria-describedby="cargo-error">
+            <input type="text" id="cargo" name="cargo" required placeholder="Ex.: Engenheiro Civil"
+              aria-describedby="cargo-error">
             <span class="erro" id="cargo-error"></span>
           </div>
           <div class="campo">
             <label for="funcao" class="obrigatorio">Função</label>
-            <input type="text" id="funcao" name="funcao" required placeholder="Ex.: Fiscalização de Obras" aria-describedby="funcao-error">
+            <input type="text" id="funcao" name="funcao" required placeholder="Ex.: Fiscalização de Obras"
+              aria-describedby="funcao-error">
             <span class="erro" id="funcao-error"></span>
           </div>
         </div>
       </section>
 
       <section class="secao">
-        <h2 class="secao__titulo">Informações técnicas</h2>
+        <h2 class="secao__titulo">Informações Técnicas</h2>
         <div class="campos">
           <fieldset class="campo campo--inteiro" aria-describedby="rtPrincipal-error">
             <legend class="obrigatorio">Responsável Técnico (RT) principal da obra?</legend>
@@ -175,19 +196,24 @@
           </div>
           <div class="campo">
             <label for="numeroRegistro" class="obrigatorio">Número de registro profissional</label>
-            <input type="text" id="numeroRegistro" name="numeroRegistro" required placeholder="Digite o número do registro" aria-describedby="numeroRegistro-error">
+            <input type="text" id="numeroRegistro" name="numeroRegistro" required
+              placeholder="Digite o número do registro" aria-describedby="numeroRegistro-error">
             <span class="erro" id="numeroRegistro-error"></span>
           </div>
           <div class="campo campo--inteiro" id="outroRegistroGroup" hidden>
             <label for="outroRegistro" class="obrigatorio">Informe o tipo de registro</label>
-            <input type="text" id="outroRegistro" name="outroRegistro" placeholder="Ex.: CRM, CRO, etc." aria-describedby="outroRegistro-error">
+            <input type="text" id="outroRegistro" name="outroRegistro" placeholder="Ex.: CRM, CRO, etc."
+              aria-describedby="outroRegistro-error">
             <span class="erro" id="outroRegistro-error"></span>
           </div>
           <fieldset class="campo campo--inteiro" aria-describedby="atividades-error">
             <legend class="obrigatorio">Marque as atividades que realizará no sistema</legend>
-            <label class="opcao"><input type="checkbox" name="atividades" value="calculo"> Lançar/Editar Memória de Cálculo/Medição</label>
-            <label class="opcao"><input type="checkbox" name="atividades" value="diario"> Lançar/Editar Diário de Obra</label>
-            <label class="opcao"><input type="checkbox" name="atividades" value="leitura"> Somente Leitura e Acompanhamento de Informações</label>
+            <label class="opcao"><input type="checkbox" name="atividades" value="calculo"> Lançar/Editar Memória de
+              Cálculo/Medição</label>
+            <label class="opcao"><input type="checkbox" name="atividades" value="diario"> Lançar/Editar Diário de
+              Obra</label>
+            <label class="opcao"><input type="checkbox" name="atividades" value="leitura"> Somente Leitura e
+              Acompanhamento de Informações</label>
             <span class="erro" id="atividades-error"></span>
           </fieldset>
           <div class="campo campo--inteiro">
@@ -200,13 +226,17 @@
       <section class="secao">
         <h2 class="secao__titulo">Enviar</h2>
         <div class="envio">
-          <p>Os dados vão direto para a equipe AGI/Semobs, que cria seu acesso ao Sistema Ellos ECM. Ao enviar, você recebe um número de protocolo.</p>
+          <p>Os dados vão direto para a equipe AGI/Semobs, que cria seu acesso ao Sistema Ellos ECM. Ao enviar, você
+            recebe um número de protocolo.</p>
           <div class="envio__acoes">
             <button type="submit" class="botao botao--principal" id="enviar">Enviar cadastro</button>
             <button type="button" class="botao" id="limpar">Limpar formulário</button>
           </div>
-          <div aria-live="polite"><p class="status" id="status" hidden></p></div>
-          <p class="envio__ajuda">Dúvidas: <a href="mailto:agi.semobs@gmail.com">agi.semobs@gmail.com</a> ou WhatsApp <a href="https://wa.me/5531992799029" target="_blank" rel="noopener">(31) 99279-9029</a>.</p>
+          <div aria-live="polite">
+            <p class="status" id="status" hidden></p>
+          </div>
+          <p class="envio__ajuda">Dúvidas: <a href="mailto:agi.semobs@gmail.com">agi.semobs@gmail.com</a> ou WhatsApp <a
+              href="https://wa.me/5531972335028" target="_blank" rel="noopener">(31) 97233-5028</a>.</p>
         </div>
       </section>
     </form>
@@ -218,8 +248,9 @@
 
     <section id="confirmacao" class="confirmacao" tabindex="-1" hidden>
       <h2>Cadastro enviado</h2>
-      <p>Seu protocolo é <strong id="protocolo"></strong>. Guarde este número: ele identifica seu pedido junto à equipe AGI/Semobs.</p>
-      <p>A equipe vai conferir os dados e criar seu acesso ao Sistema Ellos ECM.</p>
+      <p>Seu protocolo é <strong id="protocolo"></strong>. Guarde este número: ele identifica seu pedido junto à equipe
+        AGI/Semobs.</p>
+      <p>A equipe vai conferir os dados e criar seu acesso ao Sistema Ellos ECM. E agendar o seu treinamento.</p>
       <button type="button" class="botao" id="novo-cadastro">Fazer outro cadastro</button>
     </section>
   </main>
@@ -235,10 +266,11 @@
       <div class="rodape__gestao">
         <strong>Assessoria de Gestão e Inovação (AGI) – Semobs</strong><br>
         Rua Madre Margherita Fontanaresa, 432 (3º e 4º andar), Bairro Eldorado, Contagem/MG<br>
-        <a href="mailto:agi.semobs@gmail.com">agi.semobs@gmail.com</a> ou WhatsApp <a href="https://wa.me/5531992799029" rel="noopener">(31) 99279-9029</a>
+        <a href="mailto:agi.semobs@gmail.com">agi.semobs@gmail.com</a> ou WhatsApp <a href="https://wa.me/5531992799029"
+          rel="noopener">(31) 99279-9029</a>
       </div>
       <div class="rodape__base">
-        <p>Developed by Bruna Braga. Equipe AGI – Assessoria de Gestão e Inovação - Semobs / 2026.</p>
+        <p>Developed by Nuno Braga. Equipe AGI – Assessoria de Gestão e Inovação - Semobs / 2026.</p>
         <a class="botao botao--pequeno" href="../admin/index.html">Área administrativa</a>
       </div>
     </div>

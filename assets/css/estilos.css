@@ -86,7 +86,8 @@ main.conteudo { flex: 1; padding-top: 24px; padding-bottom: 40px; }
 .rodape address { font-style: normal; line-height: 1.6; }
 .rodape__gestao { flex: 1; min-width: 260px; padding-left: 16px; border-left: 3px solid var(--teal); line-height: 1.6; }
 .rodape strong { color: var(--texto); }
-.rodape__creditos { width: 100%; padding-top: 12px; border-top: 1px solid var(--linha); font-size: .8125rem; }
+.rodape__base { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; width: 100%; padding-top: 14px; border-top: 1px solid var(--linha); font-size: .8125rem; }
+.botao--pequeno { padding: 6px 14px; font-size: .875rem; }
 
 /* ===== 4. Botões ===== */
 .botao {

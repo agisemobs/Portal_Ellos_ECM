@@ -69,7 +69,7 @@ A Meta cobra por mensagem de modelo, com preços na página oficial dela. A mens
 2. Em Settings > Pages, em "Source", escolha **GitHub Actions**.
 3. A cada push, o GitHub roda os testes e, se passarem, publica o site. As pastas `testes/`, `apps-script/` e `ferramentas/` não são publicadas.
 
-A área admin fica em `https://<usuário>.github.io/<repositório>/admin/`. Nenhuma página pública tem link para ela, e ela não aparece em buscadores. Salve o endereço nos favoritos da equipe.
+A área admin fica em `https://<usuário>.github.io/<repositório>/admin/`. Em todas as páginas, o botão **Área administrativa** no rodapé leva até ela. A página não aparece em buscadores, e sem a senha ninguém vê os cadastros.
 
 ## Como funciona o painel
 

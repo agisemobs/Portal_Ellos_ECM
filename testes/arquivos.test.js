@@ -48,8 +48,9 @@ for (const perfil of ['contratada', 'contratante']) {
   });
 }
 
-test('nenhuma página pública aponta para a área admin', () => {
-  for (const pagina of PAGINAS.filter((p) => !p.startsWith('admin/'))) {
-    assert.doesNotMatch(ler(pagina), /href="[^"]*admin/, pagina);
+test('todas as páginas têm o botão de acesso à área admin no rodapé', () => {
+  for (const pagina of PAGINAS) {
+    const rodape = ler(pagina).match(/<footer[\s\S]*?<\/footer>/)[0];
+    assert.match(rodape, /href="(\.\.\/)?admin\/index\.html">Área administrativa</, pagina);
   }
 });

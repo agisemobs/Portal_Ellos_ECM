@@ -123,6 +123,24 @@ testes/                       Testes automatizados
 
 **Alterar o cabeçalho ou o rodapé:** faça a mesma mudança em todas as páginas `.html`. Os testes avisam se alguma ficar diferente.
 
+## Identidade visual
+
+O portal usa a mesma identidade do Portal da Transparência de Contagem. A paleta vem do brasão, e todo o tema está nas variáveis do início de `assets/css/estilos.css`.
+
+| Variável | Cor | Uso |
+|---|---|---|
+| `--roxo` | `#662D7D` | Cor principal: menu, botões e títulos |
+| `--teal` / `--teal-esc` | `#69B5C9` / `#1F7289` | Destaques e rodapé / textos em azul-turquesa |
+| `--amarelo` | `#EEC532` | Item ativo do menu, cadastros novos e alertas |
+| `--azul` / `--azul-esc` | `#4878B8` / `#2F5F9E` | Foco do teclado / links |
+| `--grafite` | `#272425` | Texto |
+
+- **Faixa do topo:** as quatro cores formam a faixa superior.
+- **Ilustração de Contagem:** `assets/img/ilustracao-contagem.jpg` é a imagem de fundo da abertura e do título de cada página.
+- **Logotipo:** fica em `assets/img/logo-contagem.png`. Para trocar, substitua o arquivo mantendo o nome.
+- **Fonte:** é a do sistema operacional, sem download, como no Portal da Transparência.
+- **Contraste:** os pares de cor de texto e fundo seguem o contraste mínimo de acessibilidade (AA).
+
 ## Segurança e dados pessoais (LGPD)
 
 - Os cadastros ficam só na planilha da conta da equipe. Não compartilhe essa planilha fora da equipe.

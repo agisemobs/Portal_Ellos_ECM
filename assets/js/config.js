@@ -7,7 +7,7 @@
  */
 window.Ellos = Object.assign(window.Ellos || {}, {
   config: {
-    enderecoApi: 'https://script.google.com/macros/s/AKfycbyANRcPUtmtbTWR2h4j_fxijLF7iPZDVWphGuVE1CGFzQ5dojdK3Wct13ehiAHZrbfO/exec',
+    enderecoApi: '',
     intervaloDeAlertasMs: 30000,
   },
 });

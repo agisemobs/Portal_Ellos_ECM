@@ -1,0 +1,14 @@
+{
+  "name": "portal-ellos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cadastro de usuários e tutoriais do Sistema Ellos ECM",
+  "scripts": {
+    "test": "node --test testes/*.test.js",
+    "local": "node ferramentas/servidor-local.js",
+    "sincronizar": "node ferramentas/sincronizar-apps-script.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

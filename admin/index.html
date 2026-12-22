@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Área administrativa | Portal Ellos ECM</title>
+  <meta name="description" content="Painel da equipe AGI/Semobs.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../assets/img/logo-prefeitura-contagem.png">
+  <link rel="stylesheet" href="../assets/css/estilos.css">
+  <script src="../assets/vendor/xlsx-js-style-1.2.0.min.js" defer></script>
+  <script src="../assets/js/config.js" defer></script>
+  <script src="../assets/js/api.js" defer></script>
+  <script src="../assets/js/planilha.js" defer></script>
+  <script src="../assets/js/admin.js" defer></script>
+</head>
+
+<body>
+  <a class="pular" href="#principal">Ir para o conteúdo</a>
+
+  <header class="topo">
+    <div class="conteudo">
+      <a href="../index.html"><img src="../assets/img/logo-prefeitura-contagem.png" width="300" height="99" alt="Prefeitura de Contagem, página inicial"></a>
+      <p class="topo__sistema"><strong>Sistema Ellos ECM</strong> Gestão de Obras</p>
+    </div>
+  </header>
+
+  <main id="principal" class="conteudo">
+    <div class="titulo-pagina">
+      <a class="trilha" href="../index.html">Voltar ao início</a>
+      <h1 id="titulo">Área administrativa</h1>
+      <p id="subtitulo">Acesso restrito à equipe AGI/Semobs.</p>
+    </div>
+
+    <section id="tela-login" class="login" aria-label="Entrar no painel">
+      <form id="form-login" novalidate>
+        <div class="campo">
+          <label for="senha">Senha da equipe</label>
+          <input type="password" id="senha" name="senha" autocomplete="current-password" required aria-describedby="senha-error">
+          <span class="erro" id="senha-error" aria-live="polite"></span>
+        </div>
+        <button type="submit" class="botao botao--principal" id="entrar">Entrar</button>
+      </form>
+      <noscript>
+        <p>Ative o JavaScript do navegador para usar o painel.</p>
+      </noscript>
+    </section>
+
+    <div id="painel" hidden>
+      <div class="painel__barra">
+        <p id="situacao" class="painel__situacao"></p>
+        <div class="painel__acoes">
+          <button type="button" class="botao" id="ativar-avisos">Ativar avisos do navegador</button>
+          <button type="button" class="botao" id="sair">Sair</button>
+        </div>
+      </div>
+
+      <div id="aviso-novos" class="aviso" role="alert" hidden>
+        <p id="aviso-texto"></p>
+        <button type="button" class="botao" id="fechar-aviso">Entendi</button>
+      </div>
+
+      <div class="filtros">
+        <div class="campo">
+          <label for="filtro-perfil">Perfil</label>
+          <select id="filtro-perfil">
+            <option value="">Todos</option>
+            <option value="Contratada">Contratada</option>
+            <option value="Contratante">Contratante</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="filtro-status">Status</label>
+          <select id="filtro-status">
+            <option value="">Todos</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="busca">Buscar</label>
+          <input type="search" id="busca" placeholder="Nome, CPF, protocolo, contrato ou empresa">
+        </div>
+        <button type="button" class="botao botao--principal" id="exportar">Exportar Excel</button>
+      </div>
+
+      <p id="contagem" class="contagem" aria-live="polite"></p>
+      <table class="tabela">
+        <thead>
+          <tr>
+            <th scope="col">Protocolo</th>
+            <th scope="col">Recebido em</th>
+            <th scope="col">Nome</th>
+            <th scope="col">Perfil</th>
+            <th scope="col">Status</th>
+          </tr>
+        </thead>
+        <tbody id="linhas"></tbody>
+      </table>
+      <p id="vazio" class="vazio" hidden></p>
+    </div>
+
+    <dialog id="detalhe" class="detalhe" aria-labelledby="detalhe-nome">
+      <div class="detalhe__topo">
+        <div>
+          <h2 id="detalhe-nome"></h2>
+          <p id="detalhe-resumo" class="detalhe__resumo"></p>
+        </div>
+        <button type="button" class="botao" id="fechar-detalhe">Fechar</button>
+      </div>
+      <dl id="detalhe-campos" class="detalhe__campos"></dl>
+      <form id="form-status" class="detalhe__status">
+        <div class="campo">
+          <label for="status-cadastro">Status</label>
+          <select id="status-cadastro"></select>
+        </div>
+        <div class="campo">
+          <label for="observacao">Observação <small>(só a equipe vê)</small></label>
+          <textarea id="observacao" maxlength="500" rows="3"></textarea>
+        </div>
+        <div class="detalhe__acoes">
+          <button type="submit" class="botao botao--principal" id="salvar-status">Salvar status</button>
+          <button type="button" class="botao" id="baixar-um">Baixar Excel deste cadastro</button>
+          <button type="button" class="botao botao--perigo" id="excluir">Excluir cadastro</button>
+        </div>
+        <p id="detalhe-status" class="status" role="status" hidden></p>
+      </form>
+    </dialog>
+  </main>
+
+  <footer class="rodape">
+    <div class="conteudo">
+      <p>Developed by Bruna Braga</p>
+      <p>Equipe AGI – Assessoria de Gestão e Inovação - Semobs / 2026.</p>
+    </div>
+  </footer>
+</body>
+
+</html>
